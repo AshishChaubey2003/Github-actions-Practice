@@ -1,3 +1,4 @@
+
 name: Auto Linter
 
 on:
@@ -14,3 +15,6 @@ jobs:
 
       - name: Install Linter
         run: pip install ruff
+
+      - name: Run Linter
+        run: ruff check .

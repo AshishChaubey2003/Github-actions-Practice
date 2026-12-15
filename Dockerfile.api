@@ -4,4 +4,8 @@ WORKDIR /app
 
 COPY .github/workflows/app.py ./app.py
 
+USER nobody
+
+HEALTHCHECK CMD ["python", "-c", "import app"]
+
 CMD ["python", "app.py"]

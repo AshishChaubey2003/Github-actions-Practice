@@ -1,9 +1,12 @@
-# linter 
+"""Utilities for working with Markdown chunks."""
+
 from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
 class Chunk:
+    """A heading and its associated Markdown content."""
+
     heading: str
     content: str
 

@@ -18,3 +18,4 @@ jobs:
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Docker Build
+        run: docker build -f Dockerfile.api -t my-app .
